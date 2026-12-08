@@ -52,9 +52,9 @@ public class MyHashing {
    * @return (previous seed + value) % MODULO
    */
   public int hash(char value) {
-    int temp = this.seed;
-    this.seed = (temp + value) % MODULO;
-    return temp;
+    int result = (seed + value) % MODULO;
+    seed = value;
+    return result;
   }
 
   /**
